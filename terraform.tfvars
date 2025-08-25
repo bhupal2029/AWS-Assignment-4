@@ -1,0 +1,7 @@
+key_name      = "1st"
+ami           = "ami-0861f4e788f5069dd"
+instance_type = "t2.micro"
+db_username   = "admin"
+db_password   = "Admin12345"
+az1           = "ap-south-1a"
+az2           = "ap-south-1b"
